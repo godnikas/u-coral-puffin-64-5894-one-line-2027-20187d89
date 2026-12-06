@@ -12,7 +12,7 @@ import { join } from "node:path";
 // sells at the top, rotates into gold, and then retires before its owner
 // does. Punchline lands on the last words; all three subjects in one line.
 const ENTRY =
-  "In 2027, Bitcoin passes $250,000, and your AI assistant sells at the top, buys gold, and retires before you do.";
+  "In 2027, Bitcoin passes $250,000, and the AI assistant sells at the top, buys gold, and retires before you do.";
 
 function main(): void {
   const text = ENTRY.trim();
